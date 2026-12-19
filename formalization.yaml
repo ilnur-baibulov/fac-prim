@@ -1,0 +1,81 @@
+version: "v0.4"
+
+project:
+  name: "The kernel of a factor representation need not be primitive"
+  description: >-
+    We construct a nonseparable unital AF-algebra with a faithful tracial
+    state whose GNS representation is faithful and generates a type II₁
+    factor. Every irreducible representation of the algebra has nonzero
+    kernel. The same example gives a prime, nonprimitive AF-algebra with
+    a faithful cyclic representation.
+  authors: ["Ilnur Baibulov"]
+  responsible_maintainers: ["Ilnur Baibulov"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.OA"]
+  msc2020: ["46L05", "03E75"]
+
+sources:
+  - title: "The kernel of a factor representation need not be primitive"
+    authors: ["Ilnur Baibulov"]
+    type: paper
+    relationship: formalizes
+    location: "December 2026 manuscript, abstract, Theorem 1 and Corollary 1"
+    author_endorsement: participated
+
+status:
+  scope: >-
+    The three statements in Challenge.lean correspond to Theorem 1,
+    Corollary 1 and the abstract. Solution.lean proves all three.
+    The library also proves Lemmas 1–10 and the remark in Section 2.
+    The three deliberate proof placeholders in Challenge.lean are excluded
+    from the counts below.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Google Gemini"]
+      tool_setup: "Gemini wrote the Lean proofs and revised them to follow the manuscript."
+    - method: agent
+      framework: "OpenAI Codex"
+      tool_setup: "Codex assisted with the statement audit, verification and documentation."
+  notes: >-
+    OpenAI's GPT-6.3 Astra produced the proof in ZFC. Ilnur Baibulov
+    developed the exposition and organized the argument into lemmas with
+    assistance from language models.
+
+fidelity:
+  divergences: >-
+    Lean realizes the Hilbert space of the product trace as the space of
+    square-summable functions on Pauli words. It proves unitary equivalence
+    with the GNS representation. For Lemma 10 the manuscript cites Solovay's
+    theorem, while Lean constructs the required countable partition of
+    the first uncountable ordinal into stationary sets using an Ulam matrix.
+
+review:
+  status: agent-reviewed
+  reviewers: ["OpenAI Codex"]
+  notes: >-
+    Codex compared the formal statements with the manuscript and checked
+    the axiom dependencies. The mechanical checks apply to the Lean proofs.
+    No independent human peer review is claimed.
+
+alignment:
+  namespace: FactorNonprimitive
+  statements:
+    - source: "Theorem 1"
+      lean: FactorNonprimitive.exists_unital_af_factor_not_primitive
+      module: Solution
+      status: proved
+    - source: "Corollary 1"
+      lean: FactorNonprimitive.exists_prime_unital_af_not_primitive_faithful_cyclic
+      module: Solution
+      status: proved
+    - source: "Abstract"
+      lean: FactorNonprimitive.exists_nonseparable_af_tracial_gns_typeII1_not_primitive
+      module: Solution
+      status: proved

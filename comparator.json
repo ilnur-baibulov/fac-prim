@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FactorNonprimitive.exists_unital_af_factor_not_primitive",
+    "FactorNonprimitive.exists_prime_unital_af_not_primitive_faithful_cyclic",
+    "FactorNonprimitive.exists_nonseparable_af_tracial_gns_typeII1_not_primitive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}
