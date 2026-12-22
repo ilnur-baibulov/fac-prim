@@ -19,9 +19,10 @@ classification:
 sources:
   - title: "The kernel of a factor representation need not be primitive"
     authors: ["Ilnur Baibulov"]
+    id: "https://arxiv.org/abs/2612.32451"
     type: paper
     relationship: formalizes
-    location: "December 2026 manuscript, abstract, Theorem 1 and Corollary 1"
+    location: "Abstract, Theorem 1 and Corollary 1"
     author_endorsement: participated
 
 status:

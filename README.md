@@ -2,7 +2,7 @@
 
 We construct a nonseparable unital AF-algebra with a faithful tracial state. The associated GNS representation is faithful and generates a type $\mathrm{II}_1$ factor, whereas every irreducible representation of the algebra has nonzero kernel.
 
-This repository contains a Lean 4 formalization of the proof.
+This repository contains a Lean 4 formalization of [arXiv:2612.32451](https://arxiv.org/abs/2612.32451).
 
 Dixmier proved that every closed prime ideal of a separable C<sup>∗</sup>-algebra is primitive (_Sur les C<sup>∗</sup>-algèbres_, 1960, Corollary 1) and later asked whether the separability assumption could be omitted (_C<sup>∗</sup>-Algebras_, 1977, §3.9.1(c)). Weaver gave a counterexample in _A prime C<sup>∗</sup>-algebra that is not primitive_ (2003). Weaver’s algebra admits no faithful factor representation (p. 361, note added in proof). It remained unknown whether the kernel of every nonzero factor representation is primitive.
 
